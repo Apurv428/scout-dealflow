@@ -1,0 +1,24 @@
+{
+ "repo": "dograh-hq/dograh",
+ "as_of": "2026-12-22",
+ "created": "2025-09-09",
+ "stars": 6446,
+ "forks": 1692,
+ "license": "BSD-2-Clause",
+ "issues": 242,
+ "pull_requests": 892,
+ "hn_points": 28,
+ "commits_90d": 249,
+ "authors_90d": 31,
+ "top_author_share": 0.55,
+ "pypi_monthly": {
+  "202605": 1906,
+  "202606": 1845,
+  "202607": 843,
+  "202608": 536,
+  "202609": 391,
+  "202610": 455,
+  "202611": 434
+ },
+ "docker_pulls": 104064
+}

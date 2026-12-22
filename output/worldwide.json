@@ -1,0 +1,550 @@
+{
+ "rows": [
+  {
+   "company": "Hasura",
+   "announced": "2020-02-26",
+   "best_rank_before": [
+    133,
+    "2019Q2"
+   ],
+   "share_now": 0.43,
+   "caught": {
+    "quarter": "2019Q1",
+    "world_rank": 150,
+    "ist_share": 0.87,
+    "lead_months": 10
+   }
+  },
+  {
+   "company": "RudderStack",
+   "announced": "2021-06-10",
+   "best_rank_before": [
+    477,
+    "2019Q3"
+   ],
+   "share_now": 0.777,
+   "caught": {
+    "quarter": "2019Q3",
+    "world_rank": 477,
+    "ist_share": 0.628,
+    "lead_months": 20
+   }
+  },
+  {
+   "company": "Chatwoot",
+   "announced": "2021-08-09",
+   "best_rank_before": [
+    118,
+    "2019Q4"
+   ],
+   "share_now": 0.713,
+   "caught": {
+    "quarter": "2019Q4",
+    "world_rank": 118,
+    "ist_share": 0.777,
+    "lead_months": 19
+   }
+  },
+  {
+   "company": "Appsmith",
+   "announced": "2021-10-05",
+   "best_rank_before": [
+    73,
+    "2021Q2"
+   ],
+   "share_now": 0.777,
+   "caught": {
+    "quarter": "2020Q4",
+    "world_rank": 456,
+    "ist_share": 0.586,
+    "lead_months": 9
+   }
+  },
+  {
+   "company": "Hoppscotch",
+   "announced": "2021-12-27",
+   "best_rank_before": [
+    84,
+    "2020Q4"
+   ],
+   "share_now": 0.717,
+   "caught": {
+    "quarter": "2020Q3",
+    "world_rank": 123,
+    "ist_share": 0.681,
+    "lead_months": 14
+   }
+  },
+  {
+   "company": "ToolJet",
+   "announced": "2023-02-02",
+   "best_rank_before": [
+    42,
+    "2022Q1"
+   ],
+   "share_now": 0.961,
+   "caught": {
+    "quarter": "2021Q2",
+    "world_rank": 78,
+    "ist_share": 0.991,
+    "lead_months": 19
+   }
+  },
+  {
+   "company": "SigNoz",
+   "announced": "2023-09-28",
+   "best_rank_before": [
+    67,
+    "2021Q2"
+   ],
+   "share_now": 0.798,
+   "caught": {
+    "quarter": "2021Q2",
+    "world_rank": 67,
+    "ist_share": 0.998,
+    "lead_months": 26
+   }
+  },
+  {
+   "company": "Plane",
+   "announced": "2024-01-31",
+   "best_rank_before": [
+    48,
+    "2023Q2"
+   ],
+   "share_now": 0.973,
+   "caught": {
+    "quarter": "2023Q2",
+    "world_rank": 48,
+    "ist_share": 0.985,
+    "lead_months": 6
+   }
+  },
+  {
+   "company": "Composio",
+   "announced": "2025-07-22",
+   "best_rank_before": [
+    33,
+    "2024Q3"
+   ],
+   "share_now": 0.318,
+   "caught": null
+  },
+  {
+   "company": "Portkey",
+   "announced": "2026-02-19",
+   "best_rank_before": [
+    122,
+    "2024Q1"
+   ],
+   "share_now": 0.882,
+   "caught": {
+    "quarter": "2024Q1",
+    "world_rank": 122,
+    "ist_share": 0.956,
+    "lead_months": 22
+   }
+  },
+  {
+   "company": "OpenObserve",
+   "announced": "2026-04-29",
+   "best_rank_before": [
+    166,
+    "2023Q2"
+   ],
+   "share_now": 0.492,
+   "caught": {
+    "quarter": "2023Q2",
+    "world_rank": 166,
+    "ist_share": 0.584,
+    "lead_months": 33
+   }
+  },
+  {
+   "company": "Keploy",
+   "announced": "2026-09-28",
+   "best_rank_before": [
+    1351,
+    "2022Q2"
+   ],
+   "share_now": 0.965,
+   "caught": null
+  }
+ ],
+ "caught": 10,
+ "recent_quarters": [
+  "2025Q2",
+  "2025Q3",
+  "2025Q4",
+  "2026Q1"
+ ],
+ "recent_checked": 1333,
+ "recent_unreadable": 25,
+ "recent_india_linked": {
+  "KalyanM45/AI-Project-Gallery": {
+   "commits": 61,
+   "ist": 61,
+   "share": 1.0
+  },
+  "hotheadhacker/seedbox-lite": {
+   "commits": 46,
+   "ist": 46,
+   "share": 1.0
+  },
+  "mruniquehacker/Knightbot-MD": {
+   "commits": 181,
+   "ist": 181,
+   "share": 1.0
+  },
+  "AnmolSaini16/mapcn": {
+   "commits": 180,
+   "ist": 179,
+   "share": 0.994
+  },
+  "bagisto/opensource-ecommerce-mobile-app": {
+   "commits": 131,
+   "ist": 130,
+   "share": 0.992
+  },
+  "Qloapps/QloApps": {
+   "commits": 6644,
+   "ist": 6570,
+   "share": 0.989
+  },
+  "badboysm890/ClaraVerse": {
+   "commits": 78,
+   "ist": 77,
+   "share": 0.987
+  },
+  "aureuserp/aureuserp": {
+   "commits": 4550,
+   "ist": 4463,
+   "share": 0.981
+  },
+  "potpie-ai/potpie": {
+   "commits": 854,
+   "ist": 833,
+   "share": 0.975
+  },
+  "rowboatlabs/rowboat": {
+   "commits": 3116,
+   "ist": 3034,
+   "share": 0.974
+  },
+  "zaidmukaddam/scira": {
+   "commits": 774,
+   "ist": 752,
+   "share": 0.972
+  },
+  "ente-io/ente": {
+   "commits": 65744,
+   "ist": 63762,
+   "share": 0.97
+  },
+  "flexprice/flexprice": {
+   "commits": 12355,
+   "ist": 11958,
+   "share": 0.968
+  },
+  "unopim/unopim": {
+   "commits": 1925,
+   "ist": 1862,
+   "share": 0.967
+  },
+  "sparrowapp-dev/sparrow-app": {
+   "commits": 10999,
+   "ist": 10627,
+   "share": 0.966
+  },
+  "aadi1011/AI-ML-Roadmap-from-scratch": {
+   "commits": 80,
+   "ist": 77,
+   "share": 0.963
+  },
+  "getmaxun/maxun": {
+   "commits": 7989,
+   "ist": 7692,
+   "share": 0.963
+  },
+  "knadh/oat": {
+   "commits": 282,
+   "ist": 271,
+   "share": 0.961
+  },
+  "Zackriya-Solutions/meeting-minutes": {
+   "commits": 750,
+   "ist": 707,
+   "share": 0.943
+  },
+  "ComposioHQ/agent-orchestrator": {
+   "commits": 5839,
+   "ist": 5488,
+   "share": 0.94
+  },
+  "Fincept-Corporation/FinceptTerminal": {
+   "commits": 1086,
+   "ist": 1020,
+   "share": 0.939
+  },
+  "ComposioHQ/open-claude-cowork": {
+   "commits": 32,
+   "ist": 30,
+   "share": 0.938
+  },
+  "megh-bari/pattern-craft": {
+   "commits": 182,
+   "ist": 170,
+   "share": 0.934
+  },
+  "gofr-dev/gofr": {
+   "commits": 4324,
+   "ist": 3978,
+   "share": 0.92
+  },
+  "sanjeed5/awesome-cursor-rules-mdc": {
+   "commits": 95,
+   "ist": 87,
+   "share": 0.916
+  },
+  "jnsahaj/tweakcn": {
+   "commits": 755,
+   "ist": 675,
+   "share": 0.894
+  },
+  "AmanVarshney01/create-better-t-stack": {
+   "commits": 1379,
+   "ist": 1227,
+   "share": 0.89
+  },
+  "ItzCrazyKns/Perplexica": {
+   "commits": 1011,
+   "ist": 900,
+   "share": 0.89
+  },
+  "Open-Dev-Society/OpenStock": {
+   "commits": 409,
+   "ist": 364,
+   "share": 0.89
+  },
+  "sohzm/cheating-daddy": {
+   "commits": 96,
+   "ist": 82,
+   "share": 0.854
+  },
+  "ashishpatel26/500-AI-Agents-Projects": {
+   "commits": 67,
+   "ist": 57,
+   "share": 0.851
+  },
+  "getAsterisk/claudia": {
+   "commits": 220,
+   "ist": 186,
+   "share": 0.845
+  },
+  "winfunc/opcode": {
+   "commits": 220,
+   "ist": 186,
+   "share": 0.845
+  },
+  "Arindam200/awesome-ai-apps": {
+   "commits": 631,
+   "ist": 497,
+   "share": 0.788
+  },
+  "patchy631/ai-engineering-hub": {
+   "commits": 553,
+   "ist": 432,
+   "share": 0.781
+  },
+  "kavishdevar/librepods": {
+   "commits": 675,
+   "ist": 520,
+   "share": 0.77
+  },
+  "Jpisnice/shadcn-ui-mcp-server": {
+   "commits": 147,
+   "ist": 111,
+   "share": 0.755
+  },
+  "ashishps1/awesome-low-level-design": {
+   "commits": 363,
+   "ist": 273,
+   "share": 0.752
+  },
+  "KalyanKS-NLP/llm-engineer-toolkit": {
+   "commits": 68,
+   "ist": 51,
+   "share": 0.75
+  },
+  "rudrankriyam/App-Store-Connect-CLI": {
+   "commits": 17690,
+   "ist": 13071,
+   "share": 0.739
+  },
+  "p-e-w/heretic": {
+   "commits": 219,
+   "ist": 159,
+   "share": 0.726
+  },
+  "ahujasid/blender-mcp": {
+   "commits": 336,
+   "ist": 240,
+   "share": 0.714
+  },
+  "alam00000/bentopdf": {
+   "commits": 1055,
+   "ist": 736,
+   "share": 0.698
+  },
+  "hotheadhacker/no-as-a-service": {
+   "commits": 76,
+   "ist": 53,
+   "share": 0.697
+  },
+  "CursorTouch/Windows-MCP": {
+   "commits": 873,
+   "ist": 563,
+   "share": 0.645
+  },
+  "CaviraOSS/OpenMemory": {
+   "commits": 440,
+   "ist": 277,
+   "share": 0.63
+  },
+  "mem0ai/mem0": {
+   "commits": 2670,
+   "ist": 1676,
+   "share": 0.628
+  },
+  "xtool-org/xtool": {
+   "commits": 462,
+   "ist": 252,
+   "share": 0.545
+  },
+  "tonyantony300/alt-sendme": {
+   "commits": 1514,
+   "ist": 811,
+   "share": 0.536
+  },
+  "ComposioHQ/awesome-claude-skills": {
+   "commits": 77,
+   "ist": 41,
+   "share": 0.532
+  },
+  "antinomyhq/forge": {
+   "commits": 2427,
+   "ist": 1259,
+   "share": 0.519
+  },
+  "YosemiteCrew/Yosemite-Crew": {
+   "commits": 8496,
+   "ist": 4327,
+   "share": 0.509
+  },
+  "ashishps1/awesome-leetcode-resources": {
+   "commits": 98,
+   "ist": 40,
+   "share": 0.408
+  },
+  "KeygraphHQ/shannon": {
+   "commits": 342,
+   "ist": 138,
+   "share": 0.404
+  },
+  "MODSetter/SurfSense": {
+   "commits": 12367,
+   "ist": 4842,
+   "share": 0.392
+  },
+  "originalankur/maptoposter": {
+   "commits": 51,
+   "ist": 20,
+   "share": 0.392
+  },
+  "ashishps1/awesome-system-design-resources": {
+   "commits": 156,
+   "ist": 58,
+   "share": 0.372
+  },
+  "pranshuparmar/witr": {
+   "commits": 787,
+   "ist": 287,
+   "share": 0.365
+  },
+  "NomenAK/SuperClaude": {
+   "commits": 347,
+   "ist": 121,
+   "share": 0.349
+  },
+  "SuperClaude-Org/SuperClaude_Framework": {
+   "commits": 347,
+   "ist": 121,
+   "share": 0.349
+  },
+  "DavidHDev/vue-bits": {
+   "commits": 586,
+   "ist": 194,
+   "share": 0.331
+  },
+  "GibsonAI/Memori": {
+   "commits": 633,
+   "ist": 196,
+   "share": 0.31
+  },
+  "MemoriLabs/Memori": {
+   "commits": 633,
+   "ist": 196,
+   "share": 0.31
+  },
+  "cloudflare/vibesdk": {
+   "commits": 1130,
+   "ist": 320,
+   "share": 0.283
+  },
+  "conductor-oss/conductor": {
+   "commits": 6260,
+   "ist": 1756,
+   "share": 0.281
+  },
+  "googleapis/genai-toolbox": {
+   "commits": 2047,
+   "ist": 552,
+   "share": 0.27
+  },
+  "IBM/mcp-context-forge": {
+   "commits": 3523,
+   "ist": 945,
+   "share": 0.268
+  },
+  "hacksider/Deep-Live-Cam": {
+   "commits": 673,
+   "ist": 180,
+   "share": 0.267
+  },
+  "maderix/ANE": {
+   "commits": 42,
+   "ist": 11,
+   "share": 0.262
+  },
+  "StructuredLabs/preswald": {
+   "commits": 540,
+   "ist": 141,
+   "share": 0.261
+  },
+  "google-gemini/cookbook": {
+   "commits": 919,
+   "ist": 233,
+   "share": 0.254
+  },
+  "abhigyanpatwari/GitNexus": {
+   "commits": 2464,
+   "ist": 623,
+   "share": 0.253
+  },
+  "roboflow/trackers": {
+   "commits": 545,
+   "ist": 137,
+   "share": 0.251
+  }
+ }
+}
