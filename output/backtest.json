@@ -1,0 +1,888 @@
+{
+ "located_in_universe": [
+  "Hasura",
+  "SigNoz"
+ ],
+ "run_on": "2026-12-22",
+ "location_only": {
+  "velocity": {
+   "flagged_orgs": 94,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-01",
+     "lead_months": 32,
+     "stars_at_flag": 131,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    }
+   ],
+   "early": 2
+  },
+  "all_flags": {
+   "frappe": "2018-01",
+   "Hack-with-Github": "2018-01",
+   "MindorksOpenSource": "2018-01",
+   "TheAlgorithms": "2018-01",
+   "Hashnode": "2018-01",
+   "payatu": "2018-01",
+   "wingify": "2018-01",
+   "Zomato": "2018-02",
+   "hasura": "2018-03",
+   "Flipkart": "2018-03",
+   "qcod": "2018-09",
+   "chartshq": "2018-10",
+   "gdgnewdelhi": "2019-02",
+   "bagisto": "2019-03",
+   "ReviewNB": "2019-04",
+   "fnplus": "2019-10",
+   "atlanhq": "2019-10",
+   "archerysec": "2019-11",
+   "SVCE-ACM": "2019-12",
+   "ionicfirebaseapp": "2020-01",
+   "covid19india": "2020-03",
+   "appsecco": "2020-04",
+   "midas-research": "2020-06",
+   "LetsUpgrade": "2020-07",
+   "archcraft-os": "2020-07",
+   "deepklarity": "2020-09",
+   "Py-Contributors": "2020-10",
+   "akshitagit": "2020-10",
+   "CRED-CLUB": "2021-01",
+   "SigNoz": "2021-01",
+   "razorpay": "2021-01",
+   "dream11": "2021-03",
+   "SRA-VJTI": "2021-05",
+   "krayin": "2021-06",
+   "devtron-labs": "2021-06",
+   "Python-World": "2021-07",
+   "TeamUltroid": "2021-09",
+   "codedamn": "2021-10",
+   "BaltiApps": "2021-12",
+   "DhiWise": "2021-12",
+   "BotsAppOfficial": "2022-01",
+   "indiainpixels": "2022-01",
+   "commit-live-students": "2022-01",
+   "TgCatUB": "2022-02",
+   "devkodeio": "2022-02",
+   "DulLabs": "2022-03",
+   "TeamYukki": "2022-03",
+   "InterviewReady": "2022-05",
+   "scaleracademy": "2022-09",
+   "Wai-Technologies": "2022-09",
+   "octallium": "2022-10",
+   "Clueless-Community": "2022-10",
+   "metafy-social": "2022-10",
+   "AndroidIDEOfficial": "2022-12",
+   "RetroMusicPlayer": "2022-12",
+   "juspay": "2023-01",
+   "ARPSyndicate": "2023-01",
+   "Pool-Of-Tears": "2023-01",
+   "nammayatri": "2023-03",
+   "YBIFoundation": "2023-04",
+   "NimbleBoxAI": "2023-05",
+   "FourCoreLabs": "2023-07",
+   "dot-agent": "2023-08",
+   "npci": "2023-08",
+   "segmind": "2023-08",
+   "PhonePe": "2023-12",
+   "openlit": "2024-04",
+   "KingsGambitLab": "2024-04",
+   "netsquare": "2024-04",
+   "GSSoC24": "2024-05",
+   "GrapplTech": "2024-07",
+   "Preparation-Street": "2024-09",
+   "SupersaasHQ": "2024-09",
+   "unopim": "2024-09",
+   "ZathuraDbg": "2024-11",
+   "thisuxhq": "2024-11",
+   "intentjs": "2024-12",
+   "Acode-Foundation": "2025-01",
+   "test-zeus-ai": "2025-01",
+   "heyverse": "2025-03",
+   "webreinvent": "2025-04",
+   "sparrowapp-dev": "2025-04",
+   "brahmGAN": "2025-04",
+   "Qloapps": "2025-06",
+   "Brut-Security": "2025-07",
+   "Open-Dev-Society": "2025-10",
+   "InterceptSuite": "2025-11",
+   "GreatStackDev": "2025-11",
+   "Xed-Editor": "2026-01",
+   "Fincept-Corporation": "2026-01",
+   "CodeGraphContext": "2026-02",
+   "stackryze": "2026-02",
+   "repowise-dev": "2026-04",
+   "HexmosTech": "2026-05"
+  },
+  "total": {
+   "flagged_orgs": 70,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-02",
+     "lead_months": 31,
+     "stars_at_flag": 650,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    }
+   ],
+   "early": 2
+  },
+  "recent": {
+   "flagged_orgs": 109,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-01",
+     "lead_months": 32,
+     "stars_at_flag": 131,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": null,
+     "lead_months": null,
+     "stars_at_flag": null,
+     "early": false
+    }
+   ],
+   "early": 2
+  }
+ },
+ "location_plus_outcomes": {
+  "velocity": {
+   "flagged_orgs": 95,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": "2019-09",
+     "lead_months": 21,
+     "stars_at_flag": 981,
+     "early": true
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": "2019-11",
+     "lead_months": 21,
+     "stars_at_flag": 2080,
+     "early": true
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": "2020-10",
+     "lead_months": 12,
+     "stars_at_flag": 871,
+     "early": true
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": "2020-08",
+     "lead_months": 16,
+     "stars_at_flag": 515,
+     "early": true
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": "2021-06",
+     "lead_months": 20,
+     "stars_at_flag": 2837,
+     "early": true
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-01",
+     "lead_months": 32,
+     "stars_at_flag": 131,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": "2023-04",
+     "lead_months": 9,
+     "stars_at_flag": 1597,
+     "early": true
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": "2024-06",
+     "lead_months": 13,
+     "stars_at_flag": 785,
+     "early": true
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": "2024-01",
+     "lead_months": 25,
+     "stars_at_flag": 3073,
+     "early": true
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": "2023-06",
+     "lead_months": 34,
+     "stars_at_flag": 3897,
+     "early": true
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": "2022-02",
+     "lead_months": 55,
+     "stars_at_flag": 263,
+     "early": true
+    }
+   ],
+   "early": 12
+  },
+  "all_flags": {
+   "frappe": "2018-01",
+   "Hack-with-Github": "2018-01",
+   "MindorksOpenSource": "2018-01",
+   "TheAlgorithms": "2018-01",
+   "Hashnode": "2018-01",
+   "payatu": "2018-01",
+   "wingify": "2018-01",
+   "Zomato": "2018-02",
+   "hasura": "2018-03",
+   "Flipkart": "2018-03",
+   "qcod": "2018-09",
+   "chartshq": "2018-10",
+   "gdgnewdelhi": "2019-02",
+   "bagisto": "2019-03",
+   "ReviewNB": "2019-04",
+   "rudderlabs": "2019-09",
+   "fnplus": "2019-10",
+   "chatwoot": "2019-11",
+   "atlanhq": "2019-11",
+   "SVCE-ACM": "2019-12",
+   "ionicfirebaseapp": "2020-01",
+   "covid19india": "2020-03",
+   "appsecco": "2020-04",
+   "midas-research": "2020-06",
+   "LetsUpgrade": "2020-07",
+   "archcraft-os": "2020-07",
+   "hoppscotch": "2020-08",
+   "deepklarity": "2020-09",
+   "appsmithorg": "2020-10",
+   "Py-Contributors": "2020-10",
+   "akshitagit": "2020-10",
+   "CRED-CLUB": "2021-01",
+   "SigNoz": "2021-01",
+   "dream11": "2021-03",
+   "SRA-VJTI": "2021-05",
+   "ToolJet": "2021-06",
+   "krayin": "2021-06",
+   "devtron-labs": "2021-07",
+   "Python-World": "2021-09",
+   "codedamn": "2021-10",
+   "TeamUltroid": "2021-11",
+   "BaltiApps": "2021-12",
+   "BotsAppOfficial": "2022-01",
+   "indiainpixels": "2022-01",
+   "TgCatUB": "2022-02",
+   "keploy": "2022-02",
+   "DulLabs": "2022-03",
+   "TeamYukki": "2022-03",
+   "InterviewReady": "2022-05",
+   "scaleracademy": "2022-09",
+   "Wai-Technologies": "2022-09",
+   "octallium": "2022-10",
+   "Clueless-Community": "2022-10",
+   "AndroidIDEOfficial": "2022-12",
+   "juspay": "2023-01",
+   "ARPSyndicate": "2023-01",
+   "Pool-Of-Tears": "2023-02",
+   "nammayatri": "2023-03",
+   "makeplane": "2023-04",
+   "YBIFoundation": "2023-04",
+   "openobserve": "2023-06",
+   "NimbleBoxAI": "2023-06",
+   "FourCoreLabs": "2023-07",
+   "dot-agent": "2023-08",
+   "npci": "2023-08",
+   "Portkey-AI": "2024-01",
+   "segmind": "2024-02",
+   "openlit": "2024-04",
+   "KingsGambitLab": "2024-04",
+   "netsquare": "2024-04",
+   "GSSoC24": "2024-05",
+   "ComposioHQ": "2024-06",
+   "GrapplTech": "2024-08",
+   "Preparation-Street": "2024-09",
+   "SupersaasHQ": "2024-09",
+   "ZathuraDbg": "2024-11",
+   "thisuxhq": "2024-11",
+   "intentjs": "2024-12",
+   "unopim": "2025-02",
+   "test-zeus-ai": "2025-02",
+   "heyverse": "2025-03",
+   "webreinvent": "2025-04",
+   "sparrowapp-dev": "2025-04",
+   "razorpay": "2025-04",
+   "brahmGAN": "2025-04",
+   "Brut-Security": "2025-07",
+   "Qloapps": "2025-08",
+   "Acode-Foundation": "2025-09",
+   "Open-Dev-Society": "2025-10",
+   "InterceptSuite": "2025-11",
+   "GreatStackDev": "2026-01",
+   "CodeGraphContext": "2026-02",
+   "stackryze": "2026-03",
+   "repowise-dev": "2026-04",
+   "Fincept-Corporation": "2026-04"
+  },
+  "total": {
+   "flagged_orgs": 69,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": "2019-09",
+     "lead_months": 21,
+     "stars_at_flag": 981,
+     "early": true
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": "2019-11",
+     "lead_months": 21,
+     "stars_at_flag": 2080,
+     "early": true
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": "2020-10",
+     "lead_months": 12,
+     "stars_at_flag": 871,
+     "early": true
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": "2020-09",
+     "lead_months": 15,
+     "stars_at_flag": 2317,
+     "early": true
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": "2021-06",
+     "lead_months": 20,
+     "stars_at_flag": 2837,
+     "early": true
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-04",
+     "lead_months": 29,
+     "stars_at_flag": 1026,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": "2023-04",
+     "lead_months": 9,
+     "stars_at_flag": 1597,
+     "early": true
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": "2024-07",
+     "lead_months": 12,
+     "stars_at_flag": 4485,
+     "early": true
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": "2024-01",
+     "lead_months": 25,
+     "stars_at_flag": 3073,
+     "early": true
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": "2023-06",
+     "lead_months": 34,
+     "stars_at_flag": 3897,
+     "early": true
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": "2022-08",
+     "lead_months": 49,
+     "stars_at_flag": 1046,
+     "early": true
+    }
+   ],
+   "early": 12
+  },
+  "recent": {
+   "flagged_orgs": 98,
+   "rows": [
+    {
+     "company": "Hasura",
+     "round": "Series A $9.9M",
+     "announced": "2020-02-26",
+     "flagged": "2018-03",
+     "lead_months": 23,
+     "stars_at_flag": 1410,
+     "early": true
+    },
+    {
+     "company": "RudderStack",
+     "round": "Series A $21M",
+     "announced": "2021-06-10",
+     "flagged": "2019-09",
+     "lead_months": 21,
+     "stars_at_flag": 981,
+     "early": true
+    },
+    {
+     "company": "Chatwoot",
+     "round": "Seed $1.6M",
+     "announced": "2021-08-09",
+     "flagged": "2019-11",
+     "lead_months": 21,
+     "stars_at_flag": 2080,
+     "early": true
+    },
+    {
+     "company": "Appsmith",
+     "round": "Series A $8M",
+     "announced": "2021-10-05",
+     "flagged": "2020-09",
+     "lead_months": 13,
+     "stars_at_flag": 260,
+     "early": true
+    },
+    {
+     "company": "Hoppscotch",
+     "round": "Seed $3M",
+     "announced": "2021-12-27",
+     "flagged": "2020-08",
+     "lead_months": 16,
+     "stars_at_flag": 515,
+     "early": true
+    },
+    {
+     "company": "ToolJet",
+     "round": "$4.6M",
+     "announced": "2023-02-02",
+     "flagged": "2021-06",
+     "lead_months": 20,
+     "stars_at_flag": 2837,
+     "early": true
+    },
+    {
+     "company": "SigNoz",
+     "round": "$6.5M",
+     "announced": "2023-09-28",
+     "flagged": "2021-02",
+     "lead_months": 31,
+     "stars_at_flag": 650,
+     "early": true
+    },
+    {
+     "company": "Plane",
+     "round": "Seed $4M",
+     "announced": "2024-01-31",
+     "flagged": "2023-04",
+     "lead_months": 9,
+     "stars_at_flag": 1597,
+     "early": true
+    },
+    {
+     "company": "Composio",
+     "round": "Series A $25M",
+     "announced": "2025-07-22",
+     "flagged": "2024-06",
+     "lead_months": 13,
+     "stars_at_flag": 785,
+     "early": true
+    },
+    {
+     "company": "Portkey",
+     "round": "Series A $15M",
+     "announced": "2026-02-19",
+     "flagged": "2024-01",
+     "lead_months": 25,
+     "stars_at_flag": 3073,
+     "early": true
+    },
+    {
+     "company": "OpenObserve",
+     "round": "Series A $10M",
+     "announced": "2026-04-29",
+     "flagged": "2023-06",
+     "lead_months": 34,
+     "stars_at_flag": 3897,
+     "early": true
+    },
+    {
+     "company": "Keploy",
+     "round": "Strategic (undisclosed)",
+     "announced": "2026-09-28",
+     "flagged": "2022-04",
+     "lead_months": 53,
+     "stars_at_flag": 522,
+     "early": true
+    }
+   ],
+   "early": 12
+  }
+ }
+}
